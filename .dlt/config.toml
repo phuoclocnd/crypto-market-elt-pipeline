@@ -1,0 +1,7 @@
+[runtime]
+request_timeout=60
+request_max_attempts=5
+
+
+[destination.filesystem]
+bucket_url = "s3://crypto-lakehouse"
